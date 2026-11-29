@@ -3,7 +3,7 @@
 
 Sentence Rebuilder is a browser-based NLP system that reconstructs incomplete English sentences using a Python language model service and a PHP backend.
 
-This repository is currently in active development for an undergraduate capstone project.
+Thsi project served as my Bachelor Capstone project at Athabasca University (graduation March 2026)
 
 ## Project Goals
 
@@ -12,9 +12,10 @@ This repository is currently in active development for an undergraduate capstone
 - Use PHP as backend orchestration layer.
 - Run prediction logic in Python.
 - Support user accounts and history storage (MariaDB).
-- Compare multiple transformer models (ongoing evaluation).
+- Compared multiple transformer models like BERT, modernBERT and RoBerta.
+- Settled on modernBERT due to most accurate results
 
-## Current Architecture
+## Architecture
 
 Frontend (Browser):
 - `source/webroot/frontend/index.html`
@@ -68,6 +69,8 @@ SESSION_COOKIE_SECURE=1
 
 ## Quick Start (Local)
 
+How to start locally:
+
 1. Create `source/webroot/.env` from `source/webroot/.env.example` and set your local values.
 2. Import database schema from `database/database.sql`.
 3. Ensure Python dependencies are installed (`transformers`, `torch`, etc.).
@@ -114,4 +117,3 @@ AI: BERT AI for English
 PHP Socket Server running for fast load times, cache, user login and full SQL database. 
 
 Aiming for very high accuracy in guessing words and completing missing letters correctly.
->>>>>>> 7165a4cf9193dd4cdcd1cea175b88b221388ec64
