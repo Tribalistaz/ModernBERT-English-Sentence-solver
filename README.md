@@ -3,7 +3,7 @@
 
 Sentence Rebuilder is a browser-based NLP system that reconstructs incomplete English sentences using a Python language model service and a PHP backend.
 
-Thsi project served as my Bachelor Capstone project at Athabasca University (graduation March 2026)
+This project served as my Bachelor Capstone project at Athabasca University (graduation March 2026).
 
 ## Project Goals
 
@@ -108,12 +108,12 @@ This is an educational capstone project. Design decisions prioritize explainabil
 # Word-Guesser
 
 
-English Word Guesser and word completion AI using BERT AI and English Dictionary.
+English Word Guesser and word completion AI using modernBERT AI and English Dictionary.
 Backend: Python, PHP, PY Torch
 Frontend: HTML
 Database: SQL with myphpadmin fully functional login
-AI: BERT AI for English
+AI: modernBERT AI for English + full English dictionary
 
-PHP Socket Server running for fast load times, cache, user login and full SQL database. 
+PHP Socket Server running at all times for fast load times, cache, user login and full SQL database. 
 
 Aiming for very high accuracy in guessing words and completing missing letters correctly.
