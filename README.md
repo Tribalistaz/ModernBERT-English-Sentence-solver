@@ -160,25 +160,10 @@ Security-related implementation includes:
 - Highly specialized technical and historical vocabulary can be difficult to reconstruct.
 - Dictionary-based letter reconstruction is constrained by dictionary coverage.
 - Long inputs and multiple blanks increase inference time, particularly on CPU-only infrastructure.
-- Weighted scoring is useful for semantic evaluation but includes subjective classification.
-- User feedback is collected for analysis; an automated adaptive-learning mechanism is **not implemented**.
+- Weighted scoring is useful for semantic evaluation but includes subjective classification
 
 Potential next steps include expanding the evaluation corpus, improving dictionary coverage, domain adaptation or fine-tuning, additional language support, and GPU-enabled deployment for lower latency and higher concurrency.
 
-## Repository Contents
-
-The repository can be organized around the main application components:
-
-```text
-.
-├── frontend/           # Browser interface (HTML, CSS, JavaScript)
-├── backend/            # PHP API, authentication, history, feedback
-├── python-service/     # Predictor, socket server, client bridge
-├── assets/             # Model and dictionary assets (not necessarily committed)
-├── database/            # Schema and setup scripts
-├── tests/               # Test cases and evaluation data (where publishable)
-└── README.md
-```
 
 ## Academic Project
 
