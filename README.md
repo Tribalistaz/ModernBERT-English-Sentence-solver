@@ -124,7 +124,7 @@ The target was achieved conditionally: performance was strongest on everyday lan
 | Average processing time | 8.23 s | 6.39 s |
 | Improvement | — | **21% faster** |
 
-The production environment was an Oracle Cloud VM with 4 virtual CPUs and 24 GB RAM, running on ARM architecture without a dedicated GPU. The thesis also reports GPU-equipped local testing being approximately 40–47% faster than the CPU-only server on the tested workloads. Hardware affected latency, not prediction quality; outputs were reported as nearly identical across the environments.
+The production environment was an Oracle Cloud VM with 4 virtual CPUs and 24 GB RAM, running on ARM architecture without a dedicated GPU. GPU-equipped local testing being approximately 40–47% faster than the CPU-only server on the tested workloads. Hardware affected latency, not prediction quality; outputs are reported as nearly identical across the environments.
 
 ## Deployment Environment
 
