@@ -14,6 +14,8 @@ English Sentence Rebuilder helps users recover incomplete English sentences. Use
 
 The project was designed around privacy-conscious server-side inference, modularity, transparency, and deployability without external AI APIs or dedicated GPU hardware.
 
+THIS PROJECT USES PYTHON 3.10 FOR COMPATIBILITY WITH THE UNIVERSITY SERVER. PYTHON 3.10 IS DEPRECIATED SINCE OCTOBER 2026.
+
 ## Features
 
 - **Missing-word reconstruction** using transformer masked-language modeling
